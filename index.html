@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Smart Exam Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <header><div class="brand">📘 Smart Exam Portal</div><button id="logoutBtn" class="secondary hidden">Log out</button></header>
+  <main>
+    <section id="authView" class="card auth">
+      <h1>Welcome</h1><p>Login or create a student account to access papers.</p>
+      <label>Email</label><input id="email" type="email" placeholder="you@example.com">
+      <label>Password</label><input id="password" type="password" placeholder="At least 6 characters">
+      <div class="row"><button id="loginBtn">Login</button><button id="signupBtn" class="secondary">Student Sign Up</button></div>
+      <p id="authMsg" class="message"></p>
+    </section>
+
+    <section id="appView" class="hidden">
+      <div class="welcome"><div><h1 id="hello">Dashboard</h1><p id="roleLabel"></p></div></div>
+      <section id="adminView" class="card hidden">
+        <h2>Publish a paper</h2>
+        <label>Paper title</label><input id="paperTitle" placeholder="e.g. Class 10 Science - Chapter Test">
+        <label>Class / Subject (optional)</label><input id="paperSubject" placeholder="e.g. Class 10 • Science">
+        <label>Paste the complete paper here</label>
+        <textarea id="paperBody" rows="12" placeholder="Paste your complete question paper here..."></textarea>
+        <button id="publishBtn">Publish Paper</button><p id="publishMsg" class="message"></p>
+        <p class="hint">Published papers become visible to signed-in students. There is no fixed exam schedule or timer.</p>
+      </section>
+      <section class="card">
+        <h2 id="papersHeading">Available papers</h2>
+        <div id="papersList" class="paper-list">Loading...</div>
+      </section>
+      <section id="studentSubmissions" class="card hidden">
+        <h2>My submissions</h2><div id="mySubmissions">Loading...</div>
+      </section>
+      <section id="adminSubmissions" class="card hidden">
+        <h2>Student answer sheets</h2><div id="allSubmissions">Loading...</div>
+      </section>
+    </section>
+  </main>
+  <footer>Smart Exam Portal • Simple paper sharing and answer-sheet submission</footer>
+  <script src="app.js"></script>
+</body>
+</html>
