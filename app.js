@@ -1,6 +1,6 @@
 // 1) Create a free Supabase project, then paste its Project URL and anon key below.
-const SUPABASE_URL = "PASTE_SUPABASE_PROJECT_URL_HERE";
-const SUPABASE_ANON_KEY = "PASTE_SUPABASE_ANON_KEY_HERE";
+const SUPABASE_URL = "https://kuovqemjrxaaaurqkpvr.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_n7mm4NhwuuPMe7xLv9AEsA_DLqs4yGL";
 const client = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
 const $ = id => document.getElementById(id);
